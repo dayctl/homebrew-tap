@@ -1,6 +1,6 @@
 cask "dayctl" do
-  version "0.2.4"
-  sha256 "2749293d355e563b02884041ee698fbeb3c4418decf42c3a2ab8db981b5b3faf"
+  version "0.2.5"
+  sha256 "4eb48b6dda6da85bc073d1d2ebcef1c3158028474beedb8f8578618049f5dad8"
 
   url "https://github.com/dayctl/dayctl/releases/download/v#{version}/dayctl_#{version}_universal.dmg"
   name "dayctl"
