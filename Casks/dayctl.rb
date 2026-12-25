@@ -1,8 +1,11 @@
 cask "dayctl" do
-  version "0.2.6"
-  sha256 "1d5c5e27b27bf1b47c85a2eb01685716d5ca554c21c45ca410abb35939072d49"
+  arch arm: "aarch64", intel: "x64"
 
-  url "https://github.com/dayctl/dayctl/releases/download/v#{version}/dayctl_#{version}_universal.dmg"
+  version "0.2.7"
+  sha256 arm:   "a1253e2a7b8abaf724d7614718d5d366e0a6cdca9544aa12190bf233043eb9ff",
+         intel: "0175a16ae5873ece0ac0ab8bb8900c056f05a38a99e75fb610175750221a4057"
+
+  url "https://github.com/dayctl/dayctl/releases/download/v#{version}/dayctl_#{version}_#{arch}.dmg"
   name "dayctl"
   desc "Keyboard-first calendar and personal productivity workspace"
   homepage "https://github.com/dayctl/dayctl"
