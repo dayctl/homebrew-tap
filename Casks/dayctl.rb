@@ -1,9 +1,9 @@
 cask "dayctl" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.0"
-  sha256 arm:   "eddd5997a88963c6af505fb177b38c5116856c5af34dc4498fe2dd9db466daf6",
-         intel: "76505cb6a80b74cef0d14ee4d65cb97adc662d7970c88d8a480698999e1352da"
+  version "0.3.1"
+  sha256 arm:   "e1e123ba857fc47404206f27a6c41758a809e422e66f92f6ba579d4f6c606d00",
+         intel: "8e0d13408a3e83bd9051ca4f0db0929d7c433b14c582bed01fd4a413f6924ae7"
 
   url "https://github.com/dayctl/dayctl/releases/download/v#{version}/dayctl_#{version}_#{arch}.dmg"
   name "dayctl"
